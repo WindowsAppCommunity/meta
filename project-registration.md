@@ -11,10 +11,7 @@ Projects that are registered with us are open to receiving feedback from the pub
    - [Apps](#apps)
    - [Libraries](#libraries)
    - [Platforms](#platforms)
-2. [Dedicated Channels](#dedicated-channels)
-   - [Publisher channels](#publisher-channels)
-   - [Project channels](#project-channels)
-   - [Using a channel](#using-a-channel)
+2. [Dedicated Channels](dedicated-channels.md)
 3. [How to register](#how-to-register)
 
 ## Why register?
@@ -50,35 +47,13 @@ Registering your library yields the same benefits as registering an app.
 
 ### Platforms
 
-Uno Platform, WinUI, React Native, MAUI.
+Uno Platform, WinUI, React Native, MAUI, Community Toolkit, IPFS Shipyard.
 
-Talk to an Admin to get started. Before registering, we'll chat 1-on-1 to accommodate the needs of your platform.
+For extra-large audiences, platforms and protocols. Talk to an Admin to get started. Before registering, we'll chat 1-on-1 to accommodate the needs of your platform.
 
 ## Dedicated Channels
 
-You may be eligible for a dedicated channel. There are two types:
-
-### Publisher channels
-Used when you have a lot of projects with a relatively small audience.
-
-- Your publisher name will be used to create your channel name (if you have a registered project, you're a publisher).
-
-### Project channels
-When you have a single project with a larger audience to serve.
-
-- Your project name will be used to create your channel name.
-
-### Using a channel
-
-How you use a channel is up to you, but it must remain somewhat active.
-
-Ways to use a channel
-- Share new projects, updates, designs, features, etc.
-- Collab with or gather feedback from users or other devs.
-- Communicate with your private testing group.
-- Gather design suggestions
-- Crowd-source translation for your project
-- Conduct polls
+See [dedicated channels](dedicated-channels.md).
 
 ## How to register
 
