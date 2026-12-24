@@ -1,4 +1,4 @@
-# Dedicated Channels
+# Hosted Channels
 
 You may be eligible for a dedicated channel, if we have reasonable assurance that it will remain active enough to grow in the long-term, and if you have a clean infraction history.
 

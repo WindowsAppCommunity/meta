@@ -21,6 +21,7 @@ High-level issues, documentation, planning and discussions for the Windows App C
 - [Code of Conduct](./conduct.md)
 - [Projects](#projects)
   - [Project Registration](./project-registration.md)
+  - [Hosted Channels](./hosted-channels.md)
 - [Staff Information](#staff-information)
   - [Our Staff](#our-staff)
   - [Staff Documentation](./staff/readme.md)
@@ -74,7 +75,7 @@ Ready to join our community? Here are the best ways to get started:
 
 1. **[Join our Discord server](http://discord.gg/eBHZSKG)** - Connect with developers and get real-time help
 2. **Read our [Code of Conduct](./conduct.md)** - Understand our community guidelines
-3. **Register your project** - Follow our [Project Registration](./project-registration.md) process to get dedicated support
+3. **Register your project** - Follow our [Project Registration](./project-registration.md) process to get dedicated support or [Hosted Channels](./hosted-channels.md) if you're an established member and would like to establish a long-term home.
 4. **Contribute to discussions** - Share your expertise and learn from others
 
 Whether you're a seasoned developer or just starting out, there's a place for you in our community!

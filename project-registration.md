@@ -11,7 +11,7 @@ Projects that are registered with us are open to receiving feedback from the pub
    - [Apps](#apps)
    - [Libraries](#libraries)
    - [Platforms](#platforms)
-2. [Dedicated Channels](dedicated-channels.md)
+2. [Hosted Channels](hosted-channels.md)
 3. [How to register](#how-to-register)
 
 ## Why register?
@@ -51,9 +51,9 @@ Uno Platform, WinUI, React Native, MAUI, Community Toolkit, IPFS Shipyard.
 
 For extra-large audiences, platforms and protocols. Talk to an Admin to get started. Before registering, we'll chat 1-on-1 to accommodate the needs of your platform.
 
-## Dedicated Channels
+## Hosted Channels
 
-See [dedicated channels](dedicated-channels.md).
+See [hosted channels](hosted-channels.md).
 
 ## How to register
 
