@@ -30,7 +30,7 @@ For when you need to accommodate a single project and have no immediate plans to
 2. Ask for a channel in the `#meta` channel. 
 3. A staff member will open a thread to review server and project history, future plans, provide onboarding, and ask questions for community assurance.
 4. Your channel is set up private first. Post an introduction, customize the name, description, pins, etc. 
-5. We can create any roles that you need:
+5. We can create needed self-managed roles:
     - Available roles include Leads, Developers, Translators, Testers, and Support staff.
     - Roles are tied to specific registered projects with ownership verified for that project, all self-managable.
     - Roles can be set up before the channel goes public, or at any point after.
