@@ -55,6 +55,10 @@ How you use a channel is up to you, but it must remain somewhat active.
 
 We moderate the channel for you per our code of conduct, and you are free to add additional restrictions and decide how your channel is used.
 
+We make an effort to keep the server friendly to both users and developers.
+
+Many projects separate this by using a dedicated orientation thread where contributors sync with each other and orient newcomers, holding the main channel for end consumers (either users of apps or developers that use packages). Ultimately, your audience is your choice, and you can change your setup at any time.
+
 Ways to use a channel
 - Share new projects, updates, designs, features, etc.
 - Collab with or gather feedback from users or other devs.
