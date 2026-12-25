@@ -66,7 +66,7 @@ Ways to use a channel
 - Gather design suggestions for your app or api
 - Crowd-source translation for your project
 - Conduct polls
-- Set up scheduled events for planned activity, coordinate people, and give permission to create events to specific roles
+- Set up scheduled events for planned activity or to coordinate people.
 - Create customized functionality for your publisher or project with Server Companion (open source; anybody can build any feature with it)
 
 ## Channel inactivity
