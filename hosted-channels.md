@@ -29,12 +29,12 @@ For when you need to accommodate a single project and have no immediate plans to
     - Limited to 15 projects for now. 
 2. Ask for a channel in the `#meta` channel. 
 3. A staff member will open a thread to review server and project history, future plans, provide onboarding, and ask questions for community assurance.
-4. Your channel is set up private first. Post an introduction, customize the name, description, pins, etc. 
+4. Your channel is set up private first. Post an introduction, customize the name, description (emojis and markdown links are allowed), pins, etc. You can create your own invite links directly to your channel to include in your app for your users.
 5. We can create needed self-managed roles:
     - Available roles include Leads, Developers, Translators, Testers, and Support staff.
     - Roles are tied to specific registered projects with ownership verified for that project, all self-managable.
     - Roles can be set up before the channel goes public, or at any point after.
-    - Roles can include a custom color and an app icon that will appear alongside your name in chat, as well as anyone else you give the role to.
+    - Roles can include a custom color (hex code format) and an app icon (PNG ideal) that will appear alongside your name in chat, as well as anyone else you give the role to.
 6. Let us know when you've finished setting up your channel and are ready to open it to the public.
 
 ### Typical first-time onboarding questions
